@@ -1,4 +1,4 @@
-FROM node:6.17
+FROM node:26.15
 MAINTAINER Synctree Appforce
 
 RUN apt-get update \
